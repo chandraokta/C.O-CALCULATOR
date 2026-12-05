@@ -29,7 +29,7 @@ These steps must be done by the Play Console account owner; they are not code ch
    - no internet permission required
 5. Complete **Content rating**, **Ads = No**, **Target audience**, and the export
    compliance declaration.
-6. Add the privacy policy URL. The app stores settings and history locally only.
+6. Add the privacy policy URL: https://chandraokta.github.io/C.O-CALCULATOR/privacy.html. The app stores settings and history locally only.
 7. Upload the signed AAB and roll out.
 
 ## Language limits
@@ -58,3 +58,4 @@ These steps must be done by the Play Console account owner; they are not code ch
 - [ ] small phone 480 × 800, 1080 × 2400, tablet 1600 × 2560
 - [ ] portrait and landscape rotation
 - [ ] fresh install and upgrade
+

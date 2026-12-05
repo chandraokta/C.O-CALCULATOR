@@ -55,7 +55,7 @@ pwsh -NoProfile -File app\build.ps1
 4. Complete:
    - Store listing: icon 512×512, feature graphic 1024×500, screenshots (phone and tablet),
      short description, full description.
-   - Privacy policy URL.
+   - Privacy policy URL: https://chandraokta.github.io/C.O-CALCULATOR/privacy.html
    - Data safety: **no data collected, no data shared** (the app has no INTERNET permission).
    - Content rating: Everyone.
    - Ads: No ads.
@@ -89,6 +89,7 @@ Play Store installs are unaffected because Play App Signing handles the signing 
 - [ ] Back up the keystore and password
 - [ ] Add privacy policy and support contact
 - [ ] Upload AAB, screenshots, icon, feature graphic and descriptions
+
 
 
 
