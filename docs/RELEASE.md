@@ -4,12 +4,12 @@
 
 | File | Purpose |
 |---|---|
-| `C.O-CALCULATOR-2.5.aab` | Signed Android App Bundle for Google Play |
+| `C.O-CALCULATOR-2.6.aab` | Signed Android App Bundle for Google Play |
 | `C.O-CALCULATOR.apk` | Universal APK generated from the AAB (for direct install/testing) |
 | `release/cocalculator-upload.jks` | Upload keystore — **private, never commit** |
 | `release/KEYSTORE-PASSWORD.txt` | Keystore password — **private, never commit** |
 
-Version: `2.5` (`versionCode 16`), package `com.cokalku.sc100`, minSdk 23, targetSdk 35.
+Version: `2.6` (`versionCode 17`), package `com.cokalku.sc100`, minSdk 23, targetSdk 35.
 
 ## Back up the signing key first
 
@@ -30,7 +30,7 @@ pwsh -NoProfile -File app\build-aab.ps1
 
 Outputs:
 
-- `C.O-CALCULATOR-2.5.aab`
+- `C.O-CALCULATOR-2.6.aab`
 - `app/build/proto.apk`, module files and temporary build output
 
 The script uses `release/cocalculator-upload.jks` and signs with SHA-256. `release/` and
@@ -49,7 +49,7 @@ pwsh -NoProfile -File app\build.ps1
    - Default language: English or Indonesian
    - App/Game: App
    - Free
-2. Upload **`C.O-CALCULATOR-2.5.aab`** under **Production → Create new release**.
+2. Upload **`C.O-CALCULATOR-2.6.aab`** under **Production → Create new release**.
 3. Enable **Play App Signing**. Google keeps the app-signing key; the local
    `cocalculator-upload.jks` is the upload key.
 4. Complete:
@@ -67,7 +67,7 @@ pwsh -NoProfile -File app\build.ps1
 
 ## Signature change
 
-The v2.5 release uses a new upload key. A device with an older APK signed by the old local
+The v2.5 and later releases use a new upload key. A device with an older APK signed by the old local
 key must uninstall it before installing the new universal APK:
 
 ```powershell
@@ -77,7 +77,7 @@ adb install C.O-CALCULATOR.apk
 
 Play Store installs are unaffected because Play App Signing handles the signing key.
 
-## Pre-release checklist
+## Worldwide availability\n\nSee [GLOBAL.md](GLOBAL.md). In Play Console select **all countries/regions**, add English as the\nglobal listing language and Indonesian as an additional listing. The app is offline and has no\n`INTERNET` permission, so it works without Google Play Services or a regional network.\n\n## Pre-release checklist
 
 - [ ] Test on at least three physical phones and one tablet
 - [ ] Test Android 8, 10, 12, 14 and 15 if possible
@@ -89,3 +89,6 @@ Play Store installs are unaffected because Play App Signing handles the signing 
 - [ ] Back up the keystore and password
 - [ ] Add privacy policy and support contact
 - [ ] Upload AAB, screenshots, icon, feature graphic and descriptions
+
+
+

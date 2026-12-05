@@ -22,7 +22,9 @@ $protoApk = Join-Path $build 'proto.apk'
 $protoDir = Join-Path $build 'proto'
 $module = Join-Path $build 'bundle\base'
 $moduleZip = Join-Path $build 'base.zip'
-$out = Join-Path $root 'C.O-CALCULATOR-2.5.aab'
+$manifestXml = [xml](Get-Content (Join-Path $app 'AndroidManifest.xml'))
+$versionName = $manifestXml.manifest.versionName
+$out = Join-Path $root ("C.O-CALCULATOR-$versionName.aab")
 
 foreach ($tool in @($javac, $java, $jarsigner, $androidJar, $aapt2, $d8, $bundletool, $ks, $pwFile)) {
     if (!(Test-Path $tool)) { throw "Missing build tool or signing file: $tool" }
@@ -80,4 +82,5 @@ Write-Host '7/7  Validating AAB'
 & $java -jar $bundletool validate --bundle=$out
 if ($LASTEXITCODE -ne 0) { throw 'bundletool validate failed' }
 Write-Host "Built $out"
+
 

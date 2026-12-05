@@ -2036,7 +2036,7 @@ public class CalculatorView extends View {
                 prefs.clickVolume() + "%",
                 en ? (prefs.keepAwake() ? "ON" : "OFF") : (prefs.keepAwake() ? "AKTIF" : "NONAKTIF"),
                 en ? "TOUCH TO RESET" : "KETUK UNTUK RESET",
-                "SC-100 · 2.5"
+                "SC-100 · 2.6"
         };
         float top = panel.top + ps(74);
         float footer = panel.bottom - ps(14);
@@ -2234,6 +2234,7 @@ public class CalculatorView extends View {
         }
     }
 }
+
 
 
 

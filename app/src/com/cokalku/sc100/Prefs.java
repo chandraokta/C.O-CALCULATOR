@@ -45,7 +45,11 @@ public final class Prefs {
     public void setGrouping(boolean v) { sp.edit().putBoolean("grouping", v).apply(); }
 
     /** true = English Settings labels; false = Indonesian. Other screens stay English. */
-    public boolean settingsEnglish() { return sp.getBoolean("settingsEnglish", false); }
+    public boolean settingsEnglish() {
+        if (sp.contains("settingsEnglish")) return sp.getBoolean("settingsEnglish", false);
+        String language = java.util.Locale.getDefault().getLanguage();
+        return !("in".equals(language) || "id".equals(language));
+    }
     public void setSettingsEnglish(boolean v) { sp.edit().putBoolean("settingsEnglish", v).apply(); }
 
     /** true = improper fraction (5/2); false = mixed fraction (2 1/2). */
@@ -123,6 +127,7 @@ public final class Prefs {
 
     public void clearHistory() { sp.edit().putString("history", "[]").apply(); }
 }
+
 
 
 

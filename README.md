@@ -1,7 +1,7 @@
 # C.O CALCULATOR SC-100
 
 **Repository:** [github.com/chandraokta/C.O-CALCULATOR](https://github.com/chandraokta/C.O-CALCULATOR)  
-**Latest release:** [v2.5 — C.O CALCULATOR](https://github.com/chandraokta/C.O-CALCULATOR/releases/tag/v2.5)
+**Latest release:** [v2.6 — C.O CALCULATOR](https://github.com/chandraokta/C.O-CALCULATOR/releases/tag/v2.6)
 
 A new Android scientific calculator with the tactile, physical-instrument feel of a classic
 pocket calculator. The product and interface are original; the feature set and the level of
@@ -35,13 +35,14 @@ Diuji pada 480 × 800, 1080 × 1920, 1080 × 2400, 1600 × 2560 (tablet), 800 ×
 |---|---|
 | [`app/`](app) | The complete Android application, Java + custom Canvas drawing |
 | [`C.O-CALCULATOR.apk`](C.O-CALCULATOR.apk) | Universal APK, signed dengan upload key |
-| [`C.O-CALCULATOR-2.5.aab`](https://github.com/chandraokta/C.O-CALCULATOR/releases/tag/v2.5) | AAB untuk Google Play |
+| [`C.O-CALCULATOR-2.6.aab`](https://github.com/chandraokta/C.O-CALCULATOR/releases/tag/v2.6) | AAB untuk Google Play |
 | [`design/cokalku-sc100.figcraft`](design/cokalku-sc100.figcraft) | Editable FigCraft design file (four screens) |
 | [`design/export/`](design/export) | Exported 2× design screens |
 | [`design/cokalku-icon.figcraft`](design/cokalku-icon.figcraft) | FigCraft app-icon source |
 | [`app/build.ps1`](app/build.ps1) | Reproducible APK build without Gradle |
 | [`app/build-aab.ps1`](app/build-aab.ps1) | Signed AAB build for Google Play |
 | [`docs/RELEASE.md`](docs/RELEASE.md) | Signing, AAB and Play Store release guide |
+| [`docs/GLOBAL.md`](docs/GLOBAL.md) | Worldwide availability and locale checklist |
 | [`docs/DESIGN.md`](docs/DESIGN.md) | Design system, dimensions and visual decisions |
 | [`docs/PANDUAN.md`](docs/PANDUAN.md) | Panduan lengkap semua fitur dan contoh perhitungan |
 | [`docs/CONTOH-PENGGUNAAN.md`](docs/CONTOH-PENGGUNAAN.md) | Contoh perhitungan untuk setiap fitur |
@@ -91,7 +92,7 @@ Panduan lengkap semua tombol, fitur, dan contoh perhitungan ada di
   strength and click volume (defaults: vibration on, strength 100%, sound on, volume 30%).
 - **Decimal mark:** comma by default (`0,001`), with a dot option (`0.001`).
 - **Press feedback:** every key flashes darker while pressed and fades back.
-- **Settings language:** switch the Settings menu between Indonesian and English; the calculator interface remains English.
+- **Settings language:** follows the system language by default (Indonesian on Indonesian devices, English elsewhere); can also be switched manually. The calculator interface remains English.
 - **Vibration test:** a dedicated Settings row sends a 1.5-second pattern and reports if no motor is detected.
 - **Portrait and landscape** layouts, immersive full-screen, keep-awake.
 - **32-digit internal arithmetic** using `BigDecimal` (DECIMAL128) for the four basic
@@ -127,7 +128,7 @@ Build a signed AAB for Google Play:
 pwsh -NoProfile -File app\build-aab.ps1
 ```
 
-AAB: `C.O-CALCULATOR-2.5.aab`; lihat [docs/RELEASE.md](docs/RELEASE.md).
+AAB: `C.O-CALCULATOR-2.6.aab`; lihat [docs/RELEASE.md](docs/RELEASE.md).
 
 Install on a connected device:
 
@@ -176,6 +177,10 @@ Feature and interaction inspiration: [RealCalc Scientific Calculator on Google P
 and the APK supplied in this workspace for study. The seven-segment typeface is
 [DSEG7 Classic](https://github.com/keshikan/DSEG) (SIL Open Font License); its license is
 included at `app/assets/fonts/DSEG-OFL.txt`; the runtime copy is `app/res/raw/dseg.ttf`.
+
+
+
+
 
 
 
