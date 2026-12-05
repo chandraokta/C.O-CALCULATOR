@@ -64,18 +64,16 @@ $zip.Dispose()
 if ($LASTEXITCODE -ne 0) { throw 'zipalign failed' }
 
 Write-Host '6/6  Signing'
-$ks = Join-Path $build 'cokalku.keystore'
-if (!(Test-Path $ks)) {
-    & $keytool -genkeypair -v -keystore $ks -storepass android -keypass android `
-        -alias cokalku -keyalg RSA -keysize 2048 -validity 10000 `
-        -dname 'CN=COKALKU, OU=Dev, O=COKALKU, L=Jakarta, C=ID'
-    if ($LASTEXITCODE -ne 0) { throw 'keytool failed' }
-}
+$ks = Join-Path $root 'release\cocalculator-upload.jks'
+$pwFile = Join-Path $root 'release\KEYSTORE-PASSWORD.txt'
+if (!(Test-Path $ks) -or !(Test-Path $pwFile)) { throw 'Missing release/cocalculator-upload.jks or release/KEYSTORE-PASSWORD.txt' }
+$pw = (Get-Content $pwFile -Raw).Trim()
 $out = Join-Path $build 'C.O-CALCULATOR.apk'
-& $apksigner sign --ks $ks --ks-pass pass:android --key-pass pass:android --out $out (Join-Path $build 'aligned.apk')
+& $apksigner sign --ks $ks --ks-pass "pass:$pw" --key-pass "pass:$pw" --out $out (Join-Path $build 'aligned.apk')
 if ($LASTEXITCODE -ne 0) { throw 'apksigner failed' }
 & $apksigner verify --print-certs $out
 Write-Host "Built $out"
+
 
 
 

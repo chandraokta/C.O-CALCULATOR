@@ -14,3 +14,8 @@ Thumbs.db
 .idea/
 *.iml
 
+
+# Private signing material and local release keys
+release/
+*.aab
+
