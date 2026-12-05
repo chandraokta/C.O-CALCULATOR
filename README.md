@@ -1,6 +1,8 @@
 # C.O CALCULATOR SC-100
 
 **Repository:** [github.com/chandraokta/C.O-CALCULATOR](https://github.com/chandraokta/C.O-CALCULATOR)  
+**Website:** [chandraokta.github.io/C.O-CALCULATOR](https://chandraokta.github.io/C.O-CALCULATOR/)  
+**Privacy:** [Privacy Policy](https://chandraokta.github.io/C.O-CALCULATOR/privacy.html)
 **Latest release:** [v2.6 — C.O CALCULATOR](https://github.com/chandraokta/C.O-CALCULATOR/releases/tag/v2.6)
 
 A new Android scientific calculator with the tactile, physical-instrument feel of a classic
@@ -43,6 +45,9 @@ Diuji pada 480 × 800, 1080 × 1920, 1080 × 2400, 1600 × 2560 (tablet), 800 ×
 | [`app/build-aab.ps1`](app/build-aab.ps1) | Signed AAB build for Google Play |
 | [`docs/RELEASE.md`](docs/RELEASE.md) | Signing, AAB and Play Store release guide |
 | [`docs/GLOBAL.md`](docs/GLOBAL.md) | Worldwide availability and locale checklist |
+| [`docs/index.html`](docs/index.html) | Download landing page |
+| [`docs/privacy.html`](docs/privacy.html) | Privacy policy (English and Indonesian) |
+| [`LICENSE`](LICENSE) | MIT License |
 | [`docs/DESIGN.md`](docs/DESIGN.md) | Design system, dimensions and visual decisions |
 | [`docs/PANDUAN.md`](docs/PANDUAN.md) | Panduan lengkap semua fitur dan contoh perhitungan |
 | [`docs/CONTOH-PENGGUNAAN.md`](docs/CONTOH-PENGGUNAAN.md) | Contoh perhitungan untuk setiap fitur |
@@ -177,6 +182,7 @@ Feature and interaction inspiration: [RealCalc Scientific Calculator on Google P
 and the APK supplied in this workspace for study. The seven-segment typeface is
 [DSEG7 Classic](https://github.com/keshikan/DSEG) (SIL Open Font License); its license is
 included at `app/assets/fonts/DSEG-OFL.txt`; the runtime copy is `app/res/raw/dseg.ttf`.
+
 
 
 
