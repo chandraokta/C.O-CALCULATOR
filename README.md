@@ -1,7 +1,7 @@
 # C.O CALCULATOR SC-100
 
 **Repository:** [github.com/chandraokta/C.O-CALCULATOR](https://github.com/chandraokta/C.O-CALCULATOR)  
-**Latest release:** [v2.3 — C.O CALCULATOR](https://github.com/chandraokta/C.O-CALCULATOR/releases/tag/v2.3)
+**Latest release:** [v2.4 — C.O CALCULATOR](https://github.com/chandraokta/C.O-CALCULATOR/releases/tag/v2.4)
 
 A new Android scientific calculator with the tactile, physical-instrument feel of a classic
 pocket calculator. The product and interface are original; the feature set and the level of
@@ -76,7 +76,7 @@ Panduan lengkap semua tombol, fitur, dan contoh perhitungan ada di
 - **Angle modes:** degrees, radians and grads.
 - **12-digit LCD** with a real seven-segment typeface, superscript exponents and status
   indicators (DEG/RAD/GRAD, 2nd, HYP, M, 12 DIGIT).
-- **AUTO / FIX / SCI / ENG** number formats, selectable decimals and thousands grouping.
+- **AUTO / FIX / SCI / ENG** number formats, selectable decimals and thousands grouping that is applied live while typing as well as to results.
 - **History** of the last 50 results, tap any row to reuse the value.
 - **Main memory plus nine storage slots**, with recall/store, M+, M− and clear.
 - **Unit converter:** length, mass, temperature, area, volume, speed, time, data, energy and
@@ -165,6 +165,9 @@ Feature and interaction inspiration: [RealCalc Scientific Calculator on Google P
 and the APK supplied in this workspace for study. The seven-segment typeface is
 [DSEG7 Classic](https://github.com/keshikan/DSEG) (SIL Open Font License); its license is
 included at `app/assets/fonts/DSEG-OFL.txt`; the runtime copy is `app/res/raw/dseg.ttf`.
+
+
+
 
 
 

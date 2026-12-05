@@ -323,7 +323,7 @@ Buka dengan tombol `MENU` di baris utilitas, baik portrait maupun landscape.
 | **Tanda desimal** | KOMA (`0,001`) atau TITIK (`0.001`) — default KOMA |
 | **Jumlah digit** | 2, 3, 4, 5, 6, 8, 10 |
 | **Bentuk pecahan** | CAMPURAN (`2 1/2`) atau BIASA (`5/2`) — default CAMPURAN |
-| **Pemisah ribuan** | AKTIF/NONAKTIF |
+| **Pemisah ribuan** | AKTIF/NONAKTIF — berlaku saat mengetik dan pada hasil |
 | **Getar** | AKTIF/NONAKTIF — default AKTIF |
 | **Kekuatan getar** | 20%, 40%, 60%, 80%, 100% — default 100% |
 | **Tes getar** | ketuk untuk mengirim pola getar 1,5 detik |
@@ -406,6 +406,7 @@ Contoh lain yang sudah diuji:
 - [Desain FigCraft](../design/cokalku-sc100.figcraft)
 - [Screenshot aplikasi](../design/app)
 - [Build script](../app/build.ps1)
+
 
 
 

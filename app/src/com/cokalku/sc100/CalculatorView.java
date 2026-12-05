@@ -872,7 +872,61 @@ public class CalculatorView extends View {
     /** Raw expressions are stored with a dot; the LCD shows the chosen decimal mark. */
     private String showNumbers(String s) {
         if (s == null) return "";
-        return prefs.decimalComma() ? s.replace('.', ',') : s;
+        if (!prefs.grouping()) {
+            return prefs.decimalComma() ? s.replace('.', ',') : s;
+        }
+        StringBuilder out = new StringBuilder();
+        int i = 0;
+        while (i < s.length()) {
+            char c = s.charAt(i);
+            if (Character.isDigit(c) || (c == '.' && i + 1 < s.length()
+                    && Character.isDigit(s.charAt(i + 1)))) {
+                int start = i;
+                while (i < s.length()) {
+                    char n = s.charAt(i);
+                    if (Character.isDigit(n) || n == '.') i++;
+                    else break;
+                }
+                String token = s.substring(start, i);
+                int expStart = i;
+                if (i < s.length() && (s.charAt(i) == 'e' || s.charAt(i) == 'E')) {
+                    int j = i + 1;
+                    if (j < s.length() && (s.charAt(j) == '+' || s.charAt(j) == '-')) j++;
+                    int digits = j;
+                    while (j < s.length() && Character.isDigit(s.charAt(j))) j++;
+                    if (j > digits) i = j;
+                }
+                out.append(groupTypedNumber(token));
+                out.append(s, expStart, i);
+            } else {
+                out.append(c);
+                i++;
+            }
+        }
+        return out.toString();
+    }
+
+    /** Groups only the integer part, preserving a trailing decimal point while typing. */
+    private String groupTypedNumber(String raw) {
+        boolean negative = raw.startsWith("-");
+        String s = negative ? raw.substring(1) : raw;
+        int dot = s.indexOf('.');
+        boolean hasDot = dot >= 0;
+        String ip = hasDot ? s.substring(0, dot) : s;
+        String fp = hasDot ? s.substring(dot + 1) : "";
+        String groupSep = prefs.decimalComma() ? "." : ",";
+        String decSep = prefs.decimalComma() ? "," : ".";
+        if (prefs.grouping() && ip.length() > 3) {
+            StringBuilder b = new StringBuilder();
+            int first = ip.length() % 3;
+            if (first == 0) first = 3;
+            b.append(ip, 0, first);
+            for (int i = first; i < ip.length(); i += 3) {
+                b.append(groupSep).append(ip, i, i + 3);
+            }
+            ip = b.toString();
+        }
+        return (negative ? "-" : "") + ip + (hasDot ? decSep + fp : "");
     }
 
     private String ellipsizeLeft(String s, float maxW, float size) {
@@ -1982,7 +2036,7 @@ public class CalculatorView extends View {
                 prefs.clickVolume() + "%",
                 en ? (prefs.keepAwake() ? "ON" : "OFF") : (prefs.keepAwake() ? "AKTIF" : "NONAKTIF"),
                 en ? "TOUCH TO RESET" : "KETUK UNTUK RESET",
-                "SC-100 · 2.3"
+                "SC-100 · 2.4"
         };
         float top = panel.top + ps(74);
         float footer = panel.bottom - ps(14);
@@ -2180,6 +2234,7 @@ public class CalculatorView extends View {
         }
     }
 }
+
 
 
 

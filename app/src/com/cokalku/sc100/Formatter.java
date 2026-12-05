@@ -126,7 +126,7 @@ public final class Formatter {
         String fp = dot >= 0 ? s.substring(dot + 1) : "";
         String groupSep = decimalComma ? "." : ",";
         String decSep = decimalComma ? "," : ".";
-        if (grouping && ip.length() > 4) {
+        if (grouping && ip.length() > 3) {
             StringBuilder b = new StringBuilder();
             int first = ip.length() % 3;
             if (first == 0) first = 3;
@@ -168,3 +168,4 @@ public final class Formatter {
         return new Display(formatted.substring(0, e), formatted.substring(e + 1));
     }
 }
+

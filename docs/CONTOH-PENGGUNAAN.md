@@ -193,7 +193,7 @@ Buka dengan `MENU` (portrait maupun landscape).
 | Tanda desimal | KOMA / TITIK | `1 ÷ 1000 =` → 0,001 / 0.001 |
 | Jumlah digit | 2, 3, 4, 5, 6, 8, 10 | jumlah digit desimal |
 | Bentuk pecahan | CAMPURAN / BIASA | `2 1/2` / `5/2` |
-| Pemisah ribuan | AKTIF/NONAKTIF | 1.234.567 / 1234567 |
+| Pemisah ribuan | AKTIF/NONAKTIF | saat mengetik: 1.000 / 1000 |
 | Getar | AKTIF/NONAKTIF | getar saat tombol ditekan |
 | Kekuatan getar | 20%–100% | default 100% |
 | Tes getar | ketuk | mengirim pola getar 1,5 detik |
@@ -240,6 +240,7 @@ Putar perangkat; konfigurasi dan hasil tidak hilang.
 
 Jika ada hasil yang tidak sesuai, sertakan urutan tombol dan hasil yang muncul saat
 melaporkan masalah.
+
 
 
 
