@@ -1,5 +1,10 @@
 # C.O CALCULATOR — Release Guide
 
+## Important: APK vs AAB
+
+- **APK** is for installing on a phone.
+- **AAB** is only for uploading to Google Play Console. Android cannot install an `.aab` file.
+
 ## Current release artifacts
 
 | File | Purpose |
@@ -89,6 +94,7 @@ Play Store installs are unaffected because Play App Signing handles the signing 
 - [ ] Back up the keystore and password
 - [ ] Add privacy policy and support contact
 - [ ] Upload AAB, screenshots, icon, feature graphic and descriptions
+
 
 
 
