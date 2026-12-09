@@ -9,12 +9,12 @@
 
 | File | Purpose |
 |---|---|
-| `C.O-CALCULATOR-2.6.aab` | Signed Android App Bundle for Google Play |
+| `C.O-CALCULATOR-2.7.aab` | Signed Android App Bundle for Google Play |
 | `C.O-CALCULATOR.apk` | Universal APK generated from the AAB (for direct install/testing) |
 | `release/cocalculator-upload.jks` | Upload keystore — **private, never commit** |
 | `release/KEYSTORE-PASSWORD.txt` | Keystore password — **private, never commit** |
 
-Version: `2.6` (`versionCode 17`), package `com.cokalku.sc100`, minSdk 23, targetSdk 35.
+Version: `2.7` (`versionCode 18`), package `com.cokalku.sc100`, minSdk 23, targetSdk 35.
 
 ## Back up the signing key first
 
@@ -35,7 +35,7 @@ pwsh -NoProfile -File app\build-aab.ps1
 
 Outputs:
 
-- `C.O-CALCULATOR-2.6.aab`
+- `C.O-CALCULATOR-2.7.aab`
 - `app/build/proto.apk`, module files and temporary build output
 
 The script uses `release/cocalculator-upload.jks` and signs with SHA-256. `release/` and
@@ -54,7 +54,7 @@ pwsh -NoProfile -File app\build.ps1
    - Default language: English or Indonesian
    - App/Game: App
    - Free
-2. Upload **`C.O-CALCULATOR-2.6.aab`** under **Production → Create new release**.
+2. Upload **`C.O-CALCULATOR-2.7.aab`** under **Production → Create new release**.
 3. Enable **Play App Signing**. Google keeps the app-signing key; the local
    `cocalculator-upload.jks` is the upload key.
 4. Complete:
@@ -94,6 +94,7 @@ Play Store installs are unaffected because Play App Signing handles the signing 
 - [ ] Back up the keystore and password
 - [ ] Add privacy policy and support contact
 - [ ] Upload AAB, screenshots, icon, feature graphic and descriptions
+
 
 
 

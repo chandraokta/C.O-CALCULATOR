@@ -3,7 +3,7 @@
 **Repository:** [github.com/chandraokta/C.O-CALCULATOR](https://github.com/chandraokta/C.O-CALCULATOR)  
 **Website:** [chandraokta.github.io/C.O-CALCULATOR](https://chandraokta.github.io/C.O-CALCULATOR/)  
 **Privacy:** [Privacy Policy](https://chandraokta.github.io/C.O-CALCULATOR/privacy.html)
-**Latest release:** [v2.6 — C.O CALCULATOR](https://github.com/chandraokta/C.O-CALCULATOR/releases/tag/v2.6)
+**Latest release:** [v2.7 — C.O CALCULATOR](https://github.com/chandraokta/C.O-CALCULATOR/releases/tag/v2.7)
 
 A new Android scientific calculator with the tactile, physical-instrument feel of a classic
 pocket calculator. The product and interface are original; the feature set and the level of
@@ -37,7 +37,7 @@ Diuji pada 480 × 800, 1080 × 1920, 1080 × 2400, 1600 × 2560 (tablet), 800 ×
 |---|---|
 | [`app/`](app) | The complete Android application, Java + custom Canvas drawing |
 | [`C.O-CALCULATOR.apk`](C.O-CALCULATOR.apk) | Universal APK, signed dengan upload key |
-| [`C.O-CALCULATOR-2.6.aab`](https://github.com/chandraokta/C.O-CALCULATOR/releases/tag/v2.6) | AAB untuk Google Play |
+| [`C.O-CALCULATOR-2.7.aab`](https://github.com/chandraokta/C.O-CALCULATOR/releases/tag/v2.7) | AAB untuk Google Play |
 | [`design/cokalku-sc100.figcraft`](design/cokalku-sc100.figcraft) | Editable FigCraft design file (four screens) |
 | [`design/export/`](design/export) | Exported 2× design screens |
 | [`design/cokalku-icon.figcraft`](design/cokalku-icon.figcraft) | FigCraft app-icon source |
@@ -133,7 +133,7 @@ Build a signed AAB for Google Play:
 pwsh -NoProfile -File app\build-aab.ps1
 ```
 
-AAB: `C.O-CALCULATOR-2.6.aab`; lihat [docs/RELEASE.md](docs/RELEASE.md).
+AAB: `C.O-CALCULATOR-2.7.aab`; lihat [docs/RELEASE.md](docs/RELEASE.md).
 
 Install on a connected device:
 
@@ -182,6 +182,7 @@ Feature and interaction inspiration: [RealCalc Scientific Calculator on Google P
 and the APK supplied in this workspace for study. The seven-segment typeface is
 [DSEG7 Classic](https://github.com/keshikan/DSEG) (SIL Open Font License); its license is
 included at `app/assets/fonts/DSEG-OFL.txt`; the runtime copy is `app/res/raw/dseg.ttf`.
+
 
 
 

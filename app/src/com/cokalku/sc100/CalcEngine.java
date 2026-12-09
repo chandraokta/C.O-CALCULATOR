@@ -251,6 +251,7 @@ public final class CalcEngine {
                 skip();
                 if (eat('+')) left = new Binary('+', left, parseMul());
                 else if (eat('-')) left = new Binary('-', left, parseMul());
+                else if (eat('−')) left = new Binary('-', left, parseMul());
                 else return left;
             }
         }
